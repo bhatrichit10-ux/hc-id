@@ -1,0 +1,31 @@
+{
+  "name": "hc-id",
+  "version": "1.0.0",
+  "description": "Trying to make an Identity Card which shows that you are a ~~Hack Clubber~~ guy!",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"No tests configured\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhatrichit10-ux/hc-id.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bhatrichit10-ux/hc-id/issues"
+  },
+  "homepage": "https://github.com/bhatrichit10-ux/hc-id#readme",
+  "devDependencies": {
+    "eslint": "^10.4.1",
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  }
+}
